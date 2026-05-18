@@ -15,9 +15,6 @@ public class Main {
             login.setVisible(true);
             if(login.isLoginSucceeded())
             {
-                //GameFrame frame = new GameFrame("连连看", 1000, 600);//
-                //frame.repaint();
-
                 OptionDialog start= new OptionDialog(tempParent);
                 start.setVisible(true);
             }
